@@ -34,7 +34,7 @@ First of all, set up Cocoapods for you project if it hasn't been set up before. 
 Add to **Podfile** this lines of code:
 	
 ```ruby
- pod 'CoverySDK', :tag => '1.0.0', :git => 'https://github.com/coverydevteam/ios-sdk.git'
+ pod 'CoverySDK', :tag => '1.0.0'
  pod 'TensorFlowLiteSwift'
 ```
 In a terminal, go to the root of the project where is located **Podfile** and run the command:
@@ -44,13 +44,14 @@ In a terminal, go to the root of the project where is located **Podfile** and ru
 ```
 ### _Swift Package Manager:_
 
-Also there is an option to install CoverySDK via **SPM**, but you should keep in mind that the dependency TensorFlowLiteSwift currently can be installed only via **Cocoapods**:
+You can also install CoverySDK via **SPM** (Xcode: *File → Add Package Dependencies…*) using this URL:
 
 ```swift
- dependencies: [
-    .package(url: "https://github.com/coverydevteam/ios-sdk.git", .upToNextMajor(from: "1.0.0"))
-]
+https://github.com/coverydevteam/ios-sdk
 ```
+
+⚠️ **Note:** CoverySDK depends on **TensorFlowLiteSwift**, which is currently available only via **CocoaPods**.
+
 
 ## Preparation
 
