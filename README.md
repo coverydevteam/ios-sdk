@@ -3,7 +3,6 @@
  ![Swift](https://img.shields.io/badge/Swift-5.9-orange?style=flat-square)
  ![Platforms](https://img.shields.io/badge/Platforms-iOS-yellowgreen?style=flat-square)
  ![CocoaPods Compatible](https://img.shields.io/badge/CocoaPods-compatible-orange?style=flat-square)
- [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-orange?style=flat-square)](https://img.shields.io/badge/Swift_Package_Manager-compatible-orange?style=flat-square)
 
 
 ## Table of contents
@@ -26,32 +25,22 @@
 
 ## Installation
 
-There are two approaches how to add CoverySDK to a project: **Cocoapods** or **SPM**.
-
 ### _Cocoapods package manager:_
 First of all, set up Cocoapods for you project if it hasn't been set up before. [[link]](https://guides.cocoapods.org/using/using-cocoapods)
 
 Add to **Podfile** this lines of code:
 	
 ```ruby
- pod 'CoverySDK', :tag => '1.0.0'
- pod 'TensorFlowLiteSwift'
+  sdk_version = '1.0.0'
+  
+  pod 'CoverySDK', :podspec => "https://raw.githubusercontent.com/coverydevteam/ios-sdk/#{sdk_version}/CoverySDK.podspec"
+  pod 'TensorFlowLiteSwift'
 ```
 In a terminal, go to the root of the project where is located **Podfile** and run the command:
 
 ```zsh
  pod install
 ```
-### _Swift Package Manager:_
-
-You can also install CoverySDK via **SPM** (Xcode: *File → Add Package Dependencies…*) using this URL:
-
-```swift
-https://github.com/coverydevteam/ios-sdk
-```
-
-⚠️ **Note:** CoverySDK depends on **TensorFlowLiteSwift**, which is currently available only via **CocoaPods**.
-
 
 ## Preparation
 
